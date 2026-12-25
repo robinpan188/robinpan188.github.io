@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f2">
+  <meta name="description" content="Robin Pan — nucleic acid design, research, and projects.">
+  <title>Robin Pan — research & projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Newsreader:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#fff8f2; --ink:#40352f; --muted:#715c51; --deep:#40352f; --line:#e8cfc1; --paper:#fff8f2; --peach:#a9533d; --shadow:none; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 'Newsreader',Georgia,serif; }
+    button,a { -webkit-tap-highlight-color:transparent; }
+    a { color:inherit; text-underline-offset:4px; }
+    a:hover { color:#a9533d; }
+    .site { max-width:1230px; min-height:100vh; margin:auto; padding:26px 42px 30px; position:relative; }
+    header { height:96px; display:flex; align-items:center; justify-content:space-between; }
+    .brand { display:flex; align-items:center; gap:10px; font:600 16px 'IBM Plex Mono',monospace; text-decoration:none; letter-spacing:-.04em; }
+    .top-nav { display:flex; align-items:center; gap:32px; }
+    .top-nav a { font:500 13px 'IBM Plex Mono',monospace; text-decoration:none; }
+    .top-nav .hello { background:var(--ink); color:#fff; border-radius:999px; padding:9px 18px; }
+    .hero { min-height:calc(100svh - 122px); display:grid; grid-template-columns:58% 42%; align-items:center; padding:110px 0 130px; }
+    h1 { font:500 clamp(30px,3.8vw,50px)/1.1 'IBM Plex Mono',monospace; letter-spacing:-.075em; margin:0 0 26px; max-width:650px; white-space:nowrap; }
+    h1 em { font-style:normal; color:#a9533d; }
+    .intro { font-size:18px; max-width:640px; margin:0; line-height:1.5; }
+    .intro span { display:block; }
+    .hero-art { position:relative; width:100%; max-width:195px; margin:auto; aspect-ratio:1; }
+    .hero-art img { width:100%; height:100%; object-fit:contain; display:block; }
+    .section-top { display:flex; align-items:end; justify-content:space-between; gap:20px; padding-top:78px; }
+    h2 { font:500 23px/1.3 'IBM Plex Mono',monospace; letter-spacing:-.04em; margin:0; }
+    a:focus-visible { outline:3px solid #a9533d; outline-offset:4px; }
+    .panel { padding:30px 0 92px; }
+    .featured { display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-bottom:8px; }
+    .card { background:none; border:0; border-radius:0; box-shadow:none; padding:26px 0 30px; }
+    .card.feature-card { padding:26px 0 30px; }
+    .card-kicker { color:var(--muted); font:500 12px 'IBM Plex Mono',monospace; text-transform:uppercase; letter-spacing:.04em; margin:0 0 15px; }
+    h3 { font:500 21px/1.3 'IBM Plex Mono',monospace; letter-spacing:-.04em; margin:0 0 12px; }
+    .card p { margin:0; color:#5d4c43; }
+    .card-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:0 40px; }
+    .mini-card { min-height:0; display:flex; flex-direction:column; }
+    .mini-card h3 { font-size:18px; }
+    .mini-card p:last-child { margin-top:0; padding-top:0; }
+    .pubs { margin-top:55px; }
+    .pubs h3 { font-size:23px; margin-bottom:21px; }
+    .pub { display:grid; grid-template-columns:74px 1fr; gap:15px; padding:17px 0; }
+    .pub time { font:500 12px 'IBM Plex Mono',monospace; color:var(--muted); }
+    .pub strong { font:500 13px/1.5 'IBM Plex Mono',monospace; }
+    .pub small { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
+    .pub-note { color:var(--muted); font:400 12px 'IBM Plex Mono',monospace; margin:18px 0 0; }
+    footer { padding:42px 0 80px; display:flex; align-items:center; justify-content:flex-end; gap:20px; color:var(--muted); font:400 12px 'IBM Plex Mono',monospace; }
+    footer a { font-weight:700; }
+    @media(max-width:800px) { .site{padding:22px 24px 28px}.hero{min-height:auto;grid-template-columns:1fr;gap:8px;padding:90px 0 105px}.hero-art{max-width:170px}.featured{grid-template-columns:1fr;gap:0}.card-grid{grid-template-columns:1fr 1fr}.section-top{padding-top:64px} }
+    @media(max-width:550px) { header{height:78px}.top-nav{gap:14px}.top-nav a{font-size:12px}.top-nav .hello{padding:7px 11px}.brand{font-size:15px}.hero{padding-top:88px}h1{font-size:clamp(27px,8.2vw,32px)}.intro{font-size:17px}.hero-art{width:80%;}.card-grid{grid-template-columns:1fr}.panel{padding-bottom:65px}.pub{grid-template-columns:1fr;gap:2px}footer{align-items:start;flex-direction:column;padding-bottom:58px} }
+    @media(prefers-reduced-motion:reduce) { html{scroll-behavior:auto} }
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header>
+      <a class="brand" href="#top" aria-label="Robin Pan, back to top">robin pan</a>
+      <nav class="top-nav" aria-label="Main navigation"><a href="#explore">Projects</a><a class="hello" href="mailto:robinpan188@gmail.com">Say hello</a></nav>
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="greeting">
+        <div><h1 id="greeting">Hi, it’s <em>Robin!</em></h1><p class="intro"><span>a curious little birdie :)</span><span>currently thinking abt AI for RNA design @ Lila Sciences</span></p></div>
+        <div class="hero-art"><img src="robin-sketch.png" alt="Robin’s hand-drawn bird" width="1000" height="1000"></div>
+      </section>
+      <section id="explore" aria-labelledby="explore-title">
+        <div class="section-top"><h2 id="explore-title">Things I've explored</h2></div>
+        <div class="panel" id="panel-work">
+          <div class="featured"><article class="card feature-card"><p class="card-kicker">Now · Lila Sciences</p><h3>Nucleic Acid Design</h3><p>Working on AI for nucleic acid design and agentic science</p></article><article class="card feature-card"><p class="card-kicker">Research · 2025–2026</p><h3>Wengong Jin Lab</h3><p>Worked on generative models for antibody design and built AF3Design for selectivity aware nanobody design</p></article></div>
+          <div class="card-grid"><article class="card mini-card"><p class="card-kicker">Research · 2024–2025</p><h3>George Church Lab</h3><p>Engineered aminoacyl-tRNA synthetases for nonstandard amino acids and developed protein language model pipelines for sequence design.</p></article><article class="card mini-card"><p class="card-kicker">Research · 2023–2024</p><h3>Rachelle Gaudet Lab</h3><p>Used molecular dynamics to study a chemosensory receptor, ligand interactions, and membrane protein behavior.</p></article><article class="card mini-card"><p class="card-kicker">Education · 2026</p><h3>Harvard University</h3><p>A.B. in Applied Math with high honors, with a secondary in Computer Science. Helped teach <a href="https://ls50.hsites.harvard.edu/" target="_blank" rel="noopener noreferrer">LS50</a> (Integrated Sciences) and Chem 27 (Biochemistry)</p></article></div>
+          <div class="pubs"><h3>Publications</h3><div class="pub-list"><div class="pub"><time>2026</time><div><strong><a href="https://openreview.net/pdf/103667cedeaa4eb0253ce017ba69162352872335.pdf" target="_blank" rel="noopener noreferrer">AF3Design: Selectivity-Aware Nanobody Design with AlphaFold3 *</a></strong><small>GEM Workshop at ICLR</small></div></div><div class="pub"><time>2026</time><div><strong><a href="https://arxiv.org/abs/2608.04401" target="_blank" rel="noopener noreferrer">Elbow-based MoE Routing: A Training-Free Inference Time Plugin for Expert Selection *</a></strong><small>Test Time Updates Workshop at ICLR · Oral</small></div></div><div class="pub"><time>2025</time><div><strong><a href="https://openreview.net/pdf?id=0wy0QiPkKU" target="_blank" rel="noopener noreferrer">Mutagenic: An Embedding-Based Approach to Protein Masking for Functional Redesign *</a></strong><small>Learning Meaningful Representations of Life Workshop at ICLR</small></div></div></div><p class="pub-note">* indicates first author</p></div>
+        </div>
+      </section>
+    </main>
+    <footer><span><a href="mailto:robinpan188@gmail.com">Email me</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/robin-pan-b9ab321ab/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span></footer>
+  </div>
+</body>
+</html>
